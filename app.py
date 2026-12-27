@@ -6,7 +6,7 @@ st.set_page_config(page_title="European Banking Churn Analytics", layout="wide")
 st.title("Customer Segmentation & Churn Pattern Analytics")
 
 # Load data
-df = pd.read_csv("data/bank_churn.csv")
+df = pd.read_csv("bank_churn.csv")
 df = df.drop(columns=["Surname", "RowNumber"], errors="ignore")
 
 # Segmentation
